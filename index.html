@@ -1,0 +1,422 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>root@portfolio:~$ whoami</title>
+    <link rel="stylesheet" href="styles.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Fira+Code:wght@300;400;500;600;700&family=Share+Tech+Mono&display=swap"
+          rel="stylesheet">
+</head>
+<body>
+<!-- Matrix Background -->
+<canvas id="matrix-bg"></canvas>
+
+<!-- Terminal Window -->
+<div class="terminal-window">
+    <div class="terminal-header">
+        <div class="terminal-buttons">
+            <span class="btn-close"></span>
+            <span class="btn-minimize"></span>
+            <span class="btn-maximize"></span>
+        </div>
+        <div class="terminal-title">root@portfolio: ~</div>
+    </div>
+
+    <!-- Navigation -->
+    <nav class="nav">
+        <ul>
+            <li><a href="#home" class="nav-link" data-command="home">~/home</a></li>
+            <li><a href="#about" class="nav-link" data-command="about">~/about</a></li>
+            <li><a href="#skills" class="nav-link" data-command="skills">~/skills</a></li>
+            <li><a href="#projects" class="nav-link" data-command="projects">~/projects</a></li>
+            <li><a href="#experience" class="nav-link" data-command="experience">~/experience</a></li>
+            <li><a href="#contact" class="nav-link" data-command="contact">~/contact</a></li>
+        </ul>
+    </nav>
+
+    <!-- Main Content -->
+    <main class="content">
+        <!-- Home Section -->
+        <section id="home" class="section active">
+            <div class="command-line">
+                <span class="prompt">root@portfolio:~$</span> <span class="typed-text"></span><span
+                    class="cursor">|</span>
+            </div>
+            <div class="home-content">
+                    <pre class="ascii-art">
+ ____  ____  _____ _______        ___    ____  _____ 
+/ ___\/  _ \/    /|_   _\ \      / / \  /  _ \| ____|
+\___ \| | | |  __   | |  \ \ /\ / / _ \ | |_) |  _|  
+ ___) | |_| | |     | |   \ V  V / ___ \|  _ <| |___ 
+|____/ \___/|_|     |_|    \_/\_/_/   \_\_| \_\_____|
+                                                      
+    _____ _   _  ____ ___ _   _ _____ _____ ____  
+   | ____| \ | |/ ___|_ _| \ | | ____|  ___|  _ \ 
+   |  _| |  \| | |  _ | ||  \| |  _| | |_  | |_) |
+   | |___| |\  | |_| || || |\  | |___|  _| |  _ < 
+   |_____|_| \_|\____|___|_| \_|_____|_|   |_| \_\
+                    </pre>
+                <h1 class="glitch" data-text="SANIDU UDAWATTA">SANIDU UDAWATTA</h1>
+                <p class="subtitle"><span class="accent">&gt;&gt;</span> Full Stack Developer | AI Enthusiast | Code
+                    Ninja</p>
+                <div class="cta-buttons">
+                    <a href="#projects" class="btn btn-primary">view_projects.sh</a>
+                    <a href="#contact" class="btn btn-secondary">contact_me.exe</a>
+                </div>
+            </div>
+        </section>
+
+        <!-- About Section -->
+        <section id="about" class="section">
+            <div class="command-line">
+                <span class="prompt">root@portfolio:~$</span> cat about.txt
+            </div>
+            <div class="section-content">
+                <h2><span class="accent">[</span> ABOUT_ME <span class="accent">]</span></h2>
+                <div class="terminal-output">
+                    <p><span class="accent">></span> Initializing bio.exe...</p>
+                    <p><span class="accent">></span> Loading profile... <span class="success">[OK]</span></p>
+                    <br>
+                    <p>Hey there! I'm a passionate software engineer who loves building things that live on the
+                        internet.
+                        I develop exceptional websites and web applications that provide intuitive, pixel-perfect user
+                        experiences.</p>
+                    <br>
+                    <p>My interest in software development started back in 2018 when I decided to hack together my first
+                        website.
+                        Fast-forward to today, and I've had the privilege of working on various projects ranging from
+                        e-commerce platforms
+                        to machine learning applications.</p>
+                    <br>
+                    <p>Currently, I'm focused on building accessible, inclusive products and digital experiences for a
+                        variety of clients.</p>
+                    <br>
+                    <p class="accent">$ grep -i "interests" profile.json</p>
+                    <ul class="interests-list">
+                        <li><span class="bullet">▹</span> Artificial Intelligence & Machine Learning</li>
+                        <li><span class="bullet">▹</span> Cybersecurity & Ethical Hacking</li>
+                        <li><span class="bullet">▹</span> Open Source Contribution</li>
+                        <li><span class="bullet">▹</span> Cloud Computing & DevOps</li>
+                    </ul>
+                </div>
+            </div>
+        </section>
+
+        <!-- Skills Section -->
+        <section id="skills" class="section">
+            <div class="command-line">
+                <span class="prompt">root@portfolio:~$</span> ls -la ./skills/
+            </div>
+            <div class="section-content">
+                <h2><span class="accent">[</span> SKILL_TREE <span class="accent">]</span></h2>
+                <div class="skills-grid">
+                    <div class="skill-category">
+                        <h3><span class="accent">◢</span> Languages</h3>
+                        <div class="skill-items">
+                            <div class="skill-item">
+                                <span class="skill-name">JavaScript</span>
+                                <div class="skill-bar">
+                                    <div class="skill-progress" data-progress="85"></div>
+                                </div>
+                            </div>
+                            <div class="skill-item">
+                                <span class="skill-name">TypeScript</span>
+                                <div class="skill-bar">
+                                    <div class="skill-progress" data-progress="85"></div>
+                                </div>
+                            </div>
+                            <div class="skill-item">
+                                <span class="skill-name">Java</span>
+                                <div class="skill-bar">
+                                    <div class="skill-progress" data-progress="80"></div>
+                                </div>
+                            </div>
+                            <div class="skill-item">
+                                <span class="skill-name">Python</span>
+                                <div class="skill-bar">
+                                    <div class="skill-progress" data-progress="50"></div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="skill-category">
+                        <h3><span class="accent">◢</span> Frameworks & Libraries</h3>
+                        <div class="skill-items">
+                            <div class="skill-item">
+                                <span class="skill-name">React/Next.js</span>
+                                <div class="skill-bar">
+                                    <div class="skill-progress" data-progress="88"></div>
+                                </div>
+                            </div>
+                            <div class="skill-item">
+                                <span class="skill-name">Vue.js</span>
+                                <div class="skill-bar">
+                                    <div class="skill-progress" data-progress="82"></div>
+                                </div>
+                            </div>
+                            <div class="skill-item">
+                                <span class="skill-name">Tailwind</span>
+                                <div class="skill-bar">
+                                    <div class="skill-progress" data-progress="75"></div>
+                                </div>
+                            </div>
+                            <div class="skill-item">
+                                <span class="skill-name">SpringBoot</span>
+                                <div class="skill-bar">
+                                    <div class="skill-progress" data-progress="50"></div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="skill-category">
+                        <h3><span class="accent">◢</span> Tools & Technologies</h3>
+                        <div class="skill-items">
+                            <div class="skill-item">
+                                <span class="skill-name">Git/GitHub</span>
+                                <div class="skill-bar">
+                                    <div class="skill-progress" data-progress="92"></div>
+                                </div>
+                            </div>
+                            <div class="skill-item">
+                                <span class="skill-name">Docker/Kubernetes</span>
+                                <div class="skill-bar">
+                                    <div class="skill-progress" data-progress="80"></div>
+                                </div>
+                            </div>
+                            <div class="skill-item">
+                                <span class="skill-name">AWS/Azure</span>
+                                <div class="skill-bar">
+                                    <div class="skill-progress" data-progress="78"></div>
+                                </div>
+                            </div>
+                            <div class="skill-item">
+                                <span class="skill-name">PostgreSQL/MySQL</span>
+                                <div class="skill-bar">
+                                    <div class="skill-progress" data-progress="85"></div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Projects Section -->
+        <section id="projects" class="section">
+            <div class="command-line">
+                <span class="prompt">root@portfolio:~$</span> ./show_projects.sh --featured
+            </div>
+            <div class="section-content">
+                <h2><span class="accent">[</span> FEATURED_PROJECTS <span class="accent">]</span></h2>
+                <div class="projects-grid">
+                    <div class="project-card">
+                        <div class="project-header">
+                            <span class="folder-icon">📁</span>
+                            <div class="project-links">
+                                <a href="#" class="project-link">github</a>
+                                <a href="#" class="project-link">demo</a>
+                            </div>
+                        </div>
+                        <h3>Emora - Personal Assistant</h3>
+                        <p>Thrilled to introduce our university project, 𝐄𝐦𝐨𝐫𝐚 𝐏𝐞𝐫𝐬𝐨𝐧𝐚𝐥 𝐀𝐬𝐬𝐢𝐬𝐭𝐚𝐧𝐭! 🚀 Leveraging
+                            technology to enhance productivity, well-being, and emotional support. From task management
+                            to real-time emotional tracking for children, we're revolutionizing daily life. </p>
+                        <div class="project-tech">
+                            <span class="tech-tag">Python</span>
+                            <span class="tech-tag">OpenCV</span>
+                            <span class="tech-tag">FER Library</span>
+                            <span class="tech-tag">React JS</span>
+                            <span class="tech-tag">React Native</span>
+                            <span class="tech-tag">Spring Boot</span>
+                            <span class="tech-tag">MySQL</span>
+                        </div>
+                    </div>
+
+                    <div class="project-card">
+                        <div class="project-header">
+                            <span class="folder-icon">📁</span>
+                            <div class="project-links">
+                                <a href="#" class="project-link">github</a>
+                                <a href="#" class="project-link">demo</a>
+                            </div>
+                        </div>
+                        <h3>Patient Management System for a Medical Center</h3>
+                        <p>Thrilled to unveil our latest project: Patient Management System for a Medical Center! 🏥💻
+                            Revolutionizing the patient management process, our desktop application ensures seamless
+                            operations for both receptionists and doctors, making healthcare more efficient.</p>
+                        <div class="project-tech">
+                            <span class="tech-tag">JavaFX</span>
+                            <span class="tech-tag">Hibernate</span>
+                            <span class="tech-tag">MySQL</span>
+                            <span class="tech-tag">AdobeXD</span>
+                        </div>
+                    </div>
+
+                    <div class="project-card">
+                        <div class="project-header">
+                            <span class="folder-icon">📁</span>
+                            <div class="project-links">
+                                <a href="#" class="project-link">github</a>
+                                <a href="#" class="project-link">demo</a>
+                            </div>
+                        </div>
+                        <h3>RoadSign - Tourist Aiding System</h3>
+                        <p>Excited to announce the launch of the RoadSign - Tourist Aiding System, a project aimed at
+                            transforming the tourism experience in Sri Lanka!🌴🗺 Our web-based application redefines
+                            travel planning, making it user-friendly, budget-conscious, and tailored to individual
+                            preferences. Thrilled to contribute to the growth of local businesses and showcase the
+                            beauty of undiscovered destinations. </p>
+                        <div class="project-tech">
+                            <span class="tech-tag">React JS</span>
+                            <span class="tech-tag">Spring Boot</span>
+                            <span class="tech-tag">MySQL</span>
+                            <span class="tech-tag">Figma</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Experience Section -->
+        <section id="experience" class="section">
+            <div class="command-line">
+                <span class="prompt">root@portfolio:~$</span> cat experience.log
+            </div>
+            <div class="section-content">
+                <h2><span class="accent">[</span> WORK_HISTORY <span class="accent">]</span></h2>
+                <div class="timeline">
+                    <div class="timeline-item">
+                        <div class="timeline-marker"></div>
+                        <div class="timeline-content">
+                            <div class="timeline-date">Oct 2024 - Present</div>
+                            <h3>Associate Software Engineer</h3>
+                            <h4>Parallax Technologies</h4>
+                            <p>Mainly focusing and leading the fronend developments of few projects that are
+                                scalable solutions serving 10K+ users.</p>
+                            <ul>
+                                <li>▹ Develop and lead frontend architecture</li>
+                                <li>▹ Mentored team of 2 junior developers</li>
+                                <li>▹ Improved performance of project by using latest technologies</li>
+                            </ul>
+                        </div>
+                    </div>
+
+                    <div class="timeline-item">
+                        <div class="timeline-marker"></div>
+                        <div class="timeline-content">
+                            <div class="timeline-date">Jul 2024 - Sep 2024</div>
+                            <h3>Software Engineer - Intern</h3>
+                            <h4>Parallax Technologies</h4>
+                            <p>Front end development of web applications using React TS, Tailwind CSS, and Material UI.
+                                Contributed to the company's flagship product from inception to production.</p>
+                            <ul>
+                                <li>▹ Developed strong web frontends for major two projects</li>
+                                <li>▹ Optimized data rendering reducing response time</li>
+                                <li>▹ Collaborated with UX team to implement responsive designs</li>
+                            </ul>
+                        </div>
+                    </div>
+
+                    <div class="timeline-item">
+                        <div class="timeline-marker"></div>
+                        <div class="timeline-content">
+                            <div class="timeline-date">Apr 2024 - Jun 2024</div>
+                            <h3>Software Engineer - Intern</h3>
+                            <h4>Ones & Zeros</h4>
+                            <p>Worked on various client projects, building custom web applications and maintaining
+                                existing systems.</p>
+                            <ul>
+                                <li>▹ Developed features for e-commerce platforms using Django</li>
+                                <li>▹ Fixed bugs and improved code quality across multiple projects</li>
+                                <li>▹ Participated in code reviews and agile development processes</li>
+                            </ul>
+                        </div>
+                    </div>
+
+                    <div class="timeline-item">
+                        <div class="timeline-marker"></div>
+                        <div class="timeline-content">
+                            <div class="timeline-date">Nov 2022 - Jan 2023</div>
+                            <h3>Freelance Developer</h3>
+                            <h4>Parallax Technologies</h4>
+                            <p>Worked on various client projects, building custom web applications and maintaining
+                                existing systems.</p>
+                            <ul>
+                                <li>▹ Developed features for e-commerce platforms using Vue.js</li>
+                                <li>▹ Fixed bugs and improved code quality across multiple projects</li>
+                                <li>▹ Participated in code reviews and agile development processes</li>
+                            </ul>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Contact Section -->
+        <section id="contact" class="section">
+            <div class="command-line">
+                <span class="prompt">root@portfolio:~$</span> ./initiate_contact.sh
+            </div>
+            <div class="section-content">
+                <h2><span class="accent">[</span> GET_IN_TOUCH <span class="accent">]</span></h2>
+                <div class="contact-container">
+                    <div class="contact-info">
+                        <p class="contact-intro">
+                            <span class="accent">></span> Connection established...<br>
+                            <span class="accent">></span> Ready to receive message...
+                        </p>
+                        <p>Whether you have a question or just want to say hi, I'll try my best to get back to you!</p>
+
+                        <div class="social-links">
+                            <a href="mailto:saniduhasanka@gmail.com" class="social-link">
+                                <span class="accent">[</span>email<span class="accent">]</span>
+                            </a>
+                            <a href="https://github.com" target="_blank" class="social-link">
+                                <span class="accent">[</span>github<span class="accent">]</span>
+                            </a>
+                            <a href="https://www.linkedin.com/in/sanidu-udawatta/" target="_blank" class="social-link">
+                                <span class="accent">[</span>linkedin<span class="accent">]</span>
+                            </a>
+                        </div>
+                    </div>
+
+                    <form class="contact-form" id="contact-form">
+                        <div class="form-group">
+                            <label for="name">$ echo $NAME</label>
+                            <input type="text" id="name" name="name" required>
+                        </div>
+                        <div class="form-group">
+                            <label for="email">$ echo $EMAIL</label>
+                            <input type="email" id="email" name="email" required>
+                        </div>
+                        <div class="form-group">
+                            <label for="message">$ cat message.txt</label>
+                            <textarea id="message" name="message" rows="6" required></textarea>
+                        </div>
+                        <button type="submit" class="btn btn-primary">send_message.sh</button>
+                        <div class="form-response" id="form-response"></div>
+                    </form>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="footer-content">
+            <p><span class="accent">root@portfolio:~$</span> echo "Built with ❤️ and lots of ☕"</p>
+            <p>© 2025 SANIDU UDAWATTA. All rights reserved. | <span class="accent">Connection Status:</span> <span
+                    class="success">ONLINE</span></p>
+        </div>
+    </footer>
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
+
